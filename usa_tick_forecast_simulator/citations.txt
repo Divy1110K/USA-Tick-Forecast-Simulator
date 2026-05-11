@@ -1,0 +1,30 @@
+When using this dataset please use the following citation and pay attention to the rights documented in rights.txt:
+Atlas of Living Australia (2026). ALA species sightings and OzAtlas. Occurrence dataset https://doi.org/10.15468/jayxmn accessed via GBIF.org on 2026-05-11.
+Carnegie Museums (2026). Carnegie Museum Invertebrate Zoology Collection. Occurrence dataset https://doi.org/10.15468/ykpn7b accessed via GBIF.org on 2026-05-11.
+Motz G (2026). Entomology Division, Yale Peabody Museum. Yale University Peabody Museum. Occurrence dataset https://doi.org/10.15468/95waq3 accessed via GBIF.org on 2026-05-11.
+NSW Department of Primary Industries (2025). NSW DPI Biosecurity Collections. Occurrence dataset https://doi.org/10.15468/7k7b25 accessed via GBIF.org on 2026-05-11.
+European Bioinformatics Institute (EMBL-EBI), GBIF Helpdesk (2026). INSDC Host Organism Sequences. Version 1.174. European Nucleotide Archive (EMBL-EBI). Occurrence dataset https://doi.org/10.15468/e97kmy accessed via GBIF.org on 2026-05-11.
+SysTax. SysTax -  Zoological Collections. Occurrence dataset https://doi.org/10.15468/zyqkbl accessed via GBIF.org on 2026-05-11.
+Questagame (2026). Earth Guardians Weekly Feed. Occurrence dataset https://doi.org/10.15468/slqqt8 accessed via GBIF.org on 2026-05-11.
+National Ecological Observatory Network (2026). NEON Biorepository Tick Collection (Pathogen Extracts). Occurrence dataset https://doi.org/10.15468/jws3gk accessed via GBIF.org on 2026-05-11.
+Inventaire National du Patrimoine Naturel (2022). Référentiel taxonomique national (TAXREF)-Inventaire des Collectivités d'outre-mer et de la métropole issu des données biogéographiques de TAXREF. UAR PatriNat (OFB-MNHN-CNRS-IRD), Paris. Occurrence dataset https://doi.org/10.15468/ktycv2 accessed via GBIF.org on 2026-05-11.
+Moore R, Hoare B (2025). Auckland Museum Entomology Collection. Version 1.19. Auckland War Memorial Museum. Occurrence dataset https://doi.org/10.15468/cade8j accessed via GBIF.org on 2026-05-11.
+The International Barcode of Life Consortium (2026). International Barcode of Life project (iBOL). Occurrence dataset https://doi.org/10.15468/inygc6 accessed via GBIF.org on 2026-05-11.
+Gross J, Oboyski P (2026). Essig Museum of Entomology. Version 121.441. Berkeley Natural History Museums. Occurrence dataset https://doi.org/10.15468/0saucj accessed via GBIF.org on 2026-05-11.
+Western Australian Museum (2024). Western Australian Museum provider for OZCAM. Occurrence dataset https://doi.org/10.15468/5qt0dm accessed via GBIF.org on 2026-05-11.
+National Ecological Observatory Network (2026). NEON Biorepository Tick Collection (Vouchers). Occurrence dataset https://doi.org/10.15468/5htdmv accessed via GBIF.org on 2026-05-11.
+Frost Entomological Museum (2026). Frost Entomological Museum. Occurrence dataset https://doi.org/10.15468/epw1ws accessed via GBIF.org on 2026-05-11.
+Harvard University M, Morris P J (2026). Museum of Comparative Zoology, Harvard University. Version 162.512. Museum of Comparative Zoology, Harvard University. Occurrence dataset https://doi.org/10.15468/p5rupv accessed via GBIF.org on 2026-05-11.
+South Australian Museum (2025). South Australian Museum Adelaide provider for OZCAM. Occurrence dataset https://doi.org/10.15468/wz4rrh accessed via GBIF.org on 2026-05-11.
+Queensland Museum (2026). Queensland Museum provider for OZCAM. Occurrence dataset https://doi.org/10.15468/lotsye accessed via GBIF.org on 2026-05-11.
+European Bioinformatics Institute (EMBL-EBI), GBIF Helpdesk (2026). INSDC Sequences. Version 1.173. European Nucleotide Archive (EMBL-EBI). Occurrence dataset https://doi.org/10.15468/sbmztx accessed via GBIF.org on 2026-05-11.
+Barnard J (2025). HBRC eDNA occurrence across the Hawke's Bay Region 2022. Hawke's Bay Regional Council. Occurrence dataset https://doi.org/10.15468/vg8nwq accessed via GBIF.org on 2026-05-11.
+Kim T, Lee S (2018). flora & fauna(NIBR). Version 1.14. National Institute of Biological Resources. Occurrence dataset https://doi.org/10.15468/fppdz4 accessed via GBIF.org on 2026-05-11.
+National Ecological Observatory Network (2026). NEON ticks sampled using drag cloths and tick pathogen status. Sampling event dataset https://doi.org/10.15468/b52b9z accessed via GBIF.org on 2026-05-11.
+NatureMapr (2025). NatureMapr. Occurrence dataset https://doi.org/10.15468/uye32x accessed via GBIF.org on 2026-05-11.
+Inventaire National du Patrimoine Naturel (2022). Référentiel taxonomique national (TAXREF) - Inventaire des Collectivités d'outre-mer et de la métropole (ICOM_14) issu des données biogéographiques de TAXREF v14. UAR PatriNat (OFB-MNHN-CNRS-IRD), Paris. Occurrence dataset https://doi.org/10.15468/frrkp9 accessed via GBIF.org on 2026-05-11.
+Inventaire National du Patrimoine Naturel (2021). Référentiel taxonomique national (TAXREF) - Inventaire des Collectivités d'outre-mer et de la métropole (ICOM_15) issu des données biogéographiques de TAXREF v15. UAR PatriNat (OFB-MNHN-CNRS-IRD), Paris. Occurrence dataset https://doi.org/10.15468/5a75sk accessed via GBIF.org on 2026-05-11.
+Australian Museum (2026). Australian Museum provider for OZCAM. Occurrence dataset https://doi.org/10.15468/e7susi accessed via GBIF.org on 2026-05-11.
+iNaturalist contributors, iNaturalist (2026). iNaturalist Research-grade Observations. iNaturalist.org. Occurrence dataset https://doi.org/10.15468/ab3s5x accessed via GBIF.org on 2026-05-11.
+Simpson A, Sellers E, Pagad S (2023). Global Register of Introduced and Invasive Species - United States (Contiguous) (ver.2.0, 2022). Invasive Species Specialist Group ISSG. Checklist dataset https://doi.org/10.5066/p9kfftod accessed via GBIF.org on 2026-05-11.
+Racz G (2026). Harold W. Manter Laboratory of Parasitology Collection (HWML) Parasite Collection (Arctos). Version 1.60. University of Nebraska State Museum. Occurrence dataset https://doi.org/10.15468/kfgfzr accessed via GBIF.org on 2026-05-11.

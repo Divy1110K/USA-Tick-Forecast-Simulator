@@ -1,0 +1,49 @@
+year,stateProvince,predicted_count
+2027,Arkansas,0.01
+2027,Connecticut,0.37
+2027,Delaware,0.4
+2027,District of Columbia,0.37
+2027,Illinois,0.01
+2027,Indiana,0.01
+2027,Kentucky,0.01
+2027,Maine,0.01
+2027,Maryland,0.08
+2027,Massachusetts,0.37
+2027,Michigan,0.01
+2027,Missouri,0.04
+2027,New Hampshire,0.01
+2027,New Jersey,0.41
+2027,New York,0.19
+2027,North Carolina,0.01
+2027,Ohio,0.01
+2027,Pennsylvania,0.73
+2027,Rhode Island,0.01
+2027,Tennessee,0.01
+2027,Vermont,0.37
+2027,Virginia,0.4
+2027,West Virginia,0.37
+2027,Wisconsin,0.01
+2028,Arkansas,0.43
+2028,Connecticut,0.4
+2028,Delaware,0.4
+2028,District of Columbia,0.43
+2028,Illinois,0.43
+2028,Indiana,0.43
+2028,Kentucky,0.4
+2028,Maine,0.43
+2028,Maryland,0.01
+2028,Massachusetts,0.4
+2028,Michigan,0.43
+2028,Missouri,0.43
+2028,New Hampshire,0.4
+2028,New Jersey,0.4
+2028,New York,0.01
+2028,North Carolina,0.43
+2028,Ohio,0.4
+2028,Pennsylvania,0.99
+2028,Rhode Island,0.4
+2028,Tennessee,0.43
+2028,Vermont,0.4
+2028,Virginia,0.4
+2028,West Virginia,0.4
+2028,Wisconsin,0.43

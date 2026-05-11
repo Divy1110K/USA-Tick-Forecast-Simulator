@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+packageId="23069e6b-3b90-4ec6-9101-a09d796cba7c"  system="http://gbif.org" scope="system"
+xml:lang="en">
+    <dataset>
+        <title>GBIF Occurrence Download 0011179-260507073636908</title>
+        <creator>
+            <individualName>
+                <surName>GBIF Download Service</surName>
+            </individualName>
+            <electronicMailAddress>support@gbif.org</electronicMailAddress>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <surName>GBIF Download Service</surName>
+            </individualName>
+            <electronicMailAddress>support@gbif.org</electronicMailAddress>
+        </metadataProvider>
+        <pubDate>
+                2026-05-11
+        </pubDate>
+        <language>ENGLISH</language>
+        <abstract>
+            A dataset containing all occurrences available in GBIF matching the query:
+{
+  "TaxonKey" : [
+    "is Haemaphysalis longicornis"
+  ]
+}
+The dataset includes records from the following constituent datasets. The full metadata for each constituent is also included in this archive:
+1 records from ALA species sightings and OzAtlas
+2 records from Carnegie Museum Invertebrate Zoology Collection
+10 records from Entomology Division, Yale Peabody Museum
+62 records from NSW DPI Biosecurity Collections
+221 records from INSDC Host Organism Sequences
+7 records from SysTax -  Zoological Collections
+2 records from Earth Guardians Weekly Feed
+590 records from NEON Biorepository Tick Collection (Pathogen Extracts)
+1 records from Référentiel taxonomique national (TAXREF)-Inventaire des Collectivités d'outre-mer et de la métropole issu des données biogéographiques de TAXREF
+6 records from Auckland Museum Entomology Collection
+1516 records from International Barcode of Life project (iBOL)
+1 records from Essig Museum of Entomology
+10 records from Western Australian Museum provider for OZCAM
+34 records from NEON Biorepository Tick Collection (Vouchers)
+6 records from Frost Entomological Museum
+2 records from Museum of Comparative Zoology, Harvard University
+9 records from South Australian Museum Adelaide provider for OZCAM
+7 records from Queensland Museum provider for OZCAM
+1209 records from INSDC Sequences
+2 records from HBRC eDNA occurrence across the Hawke's Bay Region 2022
+1054 records from flora &amp; fauna(NIBR)
+43 records from NEON ticks sampled using drag cloths and tick pathogen status
+1 records from NatureMapr
+1 records from Référentiel taxonomique national (TAXREF) - Inventaire des Collectivités d'outre-mer et de la métropole (ICOM_14) issu des données biogéographiques de TAXREF v14
+1 records from Référentiel taxonomique national (TAXREF) - Inventaire des Collectivités d'outre-mer et de la métropole (ICOM_15) issu des données biogéographiques de TAXREF v15
+14 records from Australian Museum provider for OZCAM
+128 records from iNaturalist Research-grade Observations
+1 records from Global Register of Introduced and Invasive Species - United States (Contiguous) (ver.2.0, 2022)
+2 records from Harold W. Manter Laboratory of Parasitology Collection (HWML) Parasite Collection (Arctos)
+
+        </abstract>
+        <contact>
+            <individualName>
+                <surName>GBIF Download Service</surName>
+            </individualName>
+            <electronicMailAddress>support@gbif.org</electronicMailAddress>
+        </contact>
+
+    </dataset>
+
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2026-05-11T16:05:50Z</dateStamp>
+                <citation identifier="0011179-260507073636908">GBIF Occurrence Download 0011179-260507073636908</citation>
+                <physical>
+                    <objectName>Darwin Core Archive</objectName>
+                    <characterEncoding>UTF-8</characterEncoding>
+                    <dataFormat>
+                        <externallyDefinedFormat>
+                            <formatName>Darwin Core Archive</formatName>
+                        </externallyDefinedFormat>
+                    </dataFormat>
+                    <distribution>
+                        <online>
+                            <url function="download">https://api.gbif.org/v1/occurrence/download/request/0011179-260507073636908.zip</url>
+                        </online>
+                    </distribution>
+                </physical>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+    </eml:eml>

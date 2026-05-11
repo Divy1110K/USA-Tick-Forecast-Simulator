@@ -1,0 +1,33 @@
+{
+  "model_note": "This simulator uses USA GBIF tick records for Haemaphysalis longicornis plus monthly climate suitability learned from the matched climate subset. Because no 2027-2028 climate projection file was supplied, the simulator reuses learned monthly seasonal/climate suitability as a repeating climatology.",
+  "forecast_years": [
+    2027,
+    2028
+  ],
+  "states_modeled": [
+    "Arkansas",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Illinois",
+    "Indiana",
+    "Kentucky",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Missouri",
+    "New Hampshire",
+    "New Jersey",
+    "New York",
+    "North Carolina",
+    "Ohio",
+    "Pennsylvania",
+    "Rhode Island",
+    "Tennessee",
+    "Vermont",
+    "Virginia",
+    "West Virginia",
+    "Wisconsin"
+  ]
+}
